@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logged out | Go Authentication</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="login-container">
+        <section class="login-card">
+
+            <div class="avatar">&#10003;</div>
+            <h1>Logged out</h1>
+            <p class="subtitle">You have been signed out successfully.</p>
+
+            <div class="form-group">
+                <a href="/login" class="btn-login">Back to login</a>
+            </div>
+
+            <p class="register-link">
+                <a href="/register">Create a new account</a>
+            </p>
+
+        </section>
+    </main>
+
+    <script src="/static/js/auth.js" defer></script>
+    <script>
+        // Clear any stored session token immediately
+        Auth.removeToken();
+    </script>
+</body>
+</html>

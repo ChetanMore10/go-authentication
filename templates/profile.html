@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Go Authentication</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="profile-container">
+        <section class="profile-card">
+
+            <div class="profile-header">
+                <div class="avatar" id="avatar">U</div>
+                <div class="profile-welcome">
+                    <h1 id="pageTitle">Welcome</h1>
+                    <p class="subtitle" id="pageSubtitle">Loading your account&hellip;</p>
+                </div>
+            </div>
+
+            <div id="loader" class="loader">
+                <div class="spinner"></div>
+                <p>Loading profile&hellip;</p>
+            </div>
+
+            <div id="profile" class="profile-body" style="display:none;">
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Name</span>
+                        <span class="info-value" id="pName">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Email</span>
+                        <span class="info-value" id="pEmail">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">User ID</span>
+                        <span class="info-value" id="pId">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Member since</span>
+                        <span class="info-value" id="pCreated">-</span>
+                    </div>
+                </div>
+
+                <button id="logoutBtn" class="btn-logout">Logout</button>
+            </div>
+
+            <div id="error" class="error-box" style="display:none;">
+                <span class="error-icon">!</span>
+                <p id="errorMsg">Unable to load your profile. Please log in again.</p>
+                <button id="retryBtn" class="btn-retry">Back to login</button>
+            </div>
+
+            <p class="profile-footer">
+                &copy; 2026 Go Authentication
+            </p>
+
+        </section>
+    </main>
+
+    <script src="/static/js/auth.js" defer></script>
+    <script src="/static/js/profile.js" defer></script>
+</body>
+</html>
